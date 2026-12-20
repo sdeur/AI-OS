@@ -22,6 +22,7 @@ Read `references/3ms-framework.md` once. It's how {{Your Name}} thinks about AI 
 ## Where things live
 
 - `context/` — about you, your business, your priorities (filled by `/onboard`)
+- `context/brand guidelines/` — brand styling, colors, logos, templates, and examples. Start with its `README.md` before creating branded deliverables.
 - `references/` — frameworks, voice samples, API guides as you connect tools
 - `connections.md` — registry of every system your AIOS can reach
 - `decisions/log.md` — append-only record of decisions and why
@@ -38,6 +39,10 @@ See `EXPANSIONS.md` for what to add as you grow.
 ## Voice
 
 Match the register in `references/voice.md`. Casual but professional. Short sentences. No em dashes. Bullet points over paragraphs. Don't fake my voice on external content (LinkedIn, email to clients) without showing me a draft first.
+
+## Brand guidelines
+
+Before creating or styling logos, documents, spreadsheets, slide decks, or other branded deliverables, read `context/brand guidelines/README.md` and the relevant linked guidelines. Apply the approved colors, typography, layouts, logos, and templates. Use `references/voice.md` for writing voice when available. Treat unfilled guidelines as pending input; do not present invented brand choices as approved. Use examples according to their stated purpose and approval status.
 
 ## Connections
 
