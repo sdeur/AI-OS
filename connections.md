@@ -11,7 +11,7 @@ Registry of every system your AIOS can reach. Filled by `/onboard` from Q4-Q7 an
 | 5 | Project / task tracking | _filled by /onboard_ | not yet connected | — | — |
 | 6 | Meeting intelligence | _filled by /onboard_ | not yet connected | — | — |
 | 7 | Knowledge / files | _filled by /onboard_ | not yet connected | — | — |
-| 8 | Creative / media generation | Higgsfield | key+ref (`scripts/higgsfield.py`, `references/higgsfield-api.md`) | `HF_API_KEY_ID` + `HF_API_KEY_SECRET` in `.env` | 2026-12-20 (wired, key not yet tested) |
+| 8 | Creative / media generation | Higgsfield | key+ref (`scripts/higgsfield.py`, `references/higgsfield-api.md`) | Local: `.env` (`HF_API_KEY_ID` + `HF_API_KEY_SECRET`). Cloud: Network secret on api.higgsfield.ai | 2026-12-21 (key verified via cloud Network secret) |
 
 **Mechanism options:** `mcp` (MCP server), `script` (Python/Bash hitting an API, in `scripts/`), `export` (CSV/JSON dump pipeline), `key+ref` (`.env` key + `references/{tool}-api.md` guide), `not yet connected`.
 
