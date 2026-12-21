@@ -70,3 +70,6 @@ python3 scripts/higgsfield.py cancel <request_id>
 
 - There's no documented "who am I" or credits endpoint. `check` calls status on a dummy request ID: 401/403 = bad key, 404/422 = key accepted.
 - Generation spends credits. Confirm before batch runs.
+- Verified 2026-12-21: `generate` with prompt only on `higgsfield-ai/soul/v2/standard` returned 1 image in about 30s.
+- Output images are hosted on a CloudFront domain (`*.cloudfront.net`). Links expire after about 7 days (`expires_at`). To download them in cloud sessions, that host must be on the network allowlist.
+- Per the OpenAPI spec, Soul (v1 `higgsfield-ai/soul/standard`) takes `num_images` (1-4), `resolution` (`2K`/`4K`), and `aspect_ratio`. The spec isn't a full catalog, so check each model's page.
