@@ -11,6 +11,7 @@ Registry of every system your AIOS can reach. Filled by `/onboard` from Q4-Q7 an
 | 5 | Project / task tracking | _filled by /onboard_ | not yet connected | — | — |
 | 6 | Meeting intelligence | _filled by /onboard_ | not yet connected | — | — |
 | 7 | Knowledge / files | _filled by /onboard_ | not yet connected | — | — |
+| 8 | Image / video generation | Higgsfield prepaid API | script: `scripts/higgsfield-api.ps1` | Windows-encrypted local API credentials; authenticated estimate succeeded | Verified in setup session via estimate endpoint; no generation submitted |
 
 **Mechanism options:** `mcp` (MCP server), `script` (Python/Bash hitting an API, in `scripts/`), `export` (CSV/JSON dump pipeline), `key+ref` (`.env` key + `references/{tool}-api.md` guide), `not yet connected`.
 

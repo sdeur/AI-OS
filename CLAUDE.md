@@ -55,6 +55,21 @@ Before creating or styling logos, documents, spreadsheets, slide decks, or other
 
 ## Connections
 
+### Higgsfield images
+
+- Use `scripts/higgsfield-api.ps1` for prepaid API work. Automatically save every completed image to `assets/higgsfield/<request-id>/` and provide local file links. See `references/higgsfield-api.md`.
+- Submission waits for completion and saves images. If waiting or downloading fails, resume with Status using the existing request ID. Never buy a second generation to recover a download.
+- Give future Higgsfield images concise descriptive filenames. Pass `-ImageName` with a subject and scene, such as `golden-retriever-puppy-on-grass`; the helper adds the image number and extension. Avoid sensitive information in filenames.
+
+### Secrets and sensitive data
+
+- A root `.env` exists for future local credentials when an integration needs dotenv configuration. Never read its contents into tool output, chat, or model context. Use local code to load only required values without displaying them. See `references/local-secrets.md`. Keep `.env.example` limited to blank placeholders. Higgsfield continues using its existing encrypted credential file.
+- Keep API secrets, tokens and passwords local. Prefer Windows-encrypted credential storage for local scripts. A `.env` file is plaintext, not a vault.
+- Never print secrets, paste them into chat, commit them, or put them in documentation, logs, command arguments or generated deliverables. Ask for masked local entry when needed.
+- Send credentials only to the intended service's verified authentication endpoint or authorization header, as required for an authorized task. Do not send them to unrelated tools or services.
+- Keep local credential files in ignored `.local/`; keep `.env` variants ignored. Example files may contain placeholders only. Git ignore rules do not remove previously tracked files or prevent backups and sync.
+- These rules also apply to sensitive client and business data. Use only the minimum data needed for an authorized task. Do not promise that local storage prevents access by processes running under the same Windows account.
+
 {{Filled by /onboard from Q4-Q7. Each entry is a tool the AIOS knows about but may not be connected to yet. Run /audit to see freshness.}}
 
 ## How you work with me
