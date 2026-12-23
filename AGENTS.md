@@ -24,6 +24,7 @@ Read `references/3ms-framework.md` once. It's how {{Your Name}} thinks about AI 
 - For Hyperframes video work, read the installed `hyperframes/SKILL.md`; use `hyperframes-cli/SKILL.md` and `hyperframes-registry/SKILL.md` for their respective workflows.
 - Codex skill location: `~/.codex/skills/` (`C:/Users/Steven Deur/.codex/skills/` on this machine). Shared agent skill location: `~/.agents/skills/` (`C:/Users/Steven Deur/.agents/skills/` on this machine). Each contains the three skill folders above.
 - Keep installed skills in their managed locations. On another machine, install them locally and use that machine's skill paths.
+- Render browser: HyperFrames uses its own pinned browser in `~/.cache/hyperframes`, shared by Claude Code and Codex. In Codex, `render`, `check`, `snapshot` and `preview` fail or hang inside the sandbox. Request approval to run those commands outside the sandbox. Do not turn off the Codex or Chrome sandbox settings to work around it.
 - Store Hyperframes project source and configuration under `projects/<project-name>/`. Commit source files and dependency manifests; exclude credentials, `node_modules/`, and temporary render files from Git.
 - Apply the brand guidelines below when creating branded videos.
 
